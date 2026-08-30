@@ -1,3 +1,5 @@
+
+
 ![KodiBot](https://kodibot.com/assets/images/screenshot-7789f673756b43b7bfb8af5c207600ec.png)
 
 ### KodiBot - Local Chatbot App for Desktop
@@ -14,7 +16,7 @@ Please visit [kodibot.com](https://kodibot.com) for more information.
 
 ### Features
 
-KodiBot has a simple and user friendly interface. You can esily create chat assistant cards and customize them for specific tasks or topics by adding instructions. You can save cards to JSON file share them with others. KodiBot supports both Llama.cpp compatible models and OpenAI API. It stores your history with each chat assistant separately. You can easily navigate and switch between chat assistants from the sidebar.
+KodiBot has a simple and user friendly interface. You can easily create chat assistant cards and customize them for specific tasks or topics by adding instructions. You can save cards to JSON file share them with others. KodiBot supports both Llama.cpp compatible models and OpenAI API. It stores your history with each chat assistant separately. You can easily navigate and switch between chat assistants from the sidebar.
 
 ### Creating Local Assistant
 
